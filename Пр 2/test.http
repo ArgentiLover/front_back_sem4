@@ -1,2 +1,25 @@
+### Получить все товары
+GET http://localhost:3000/products
+
+### Получить товар по ID
+GET http://localhost:3000/products/1
+
+### Создать новый товар (POST)
 POST http://localhost:3000/products
-Content-T
+Content-Type: application/json
+
+{
+  "name": "Мышка",
+  "price": 1500
+}
+
+### Обновить товар
+PATCH http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+  "price": 1300
+}
+
+### Удалить товар
+DELETE http://localhost:3000/products/2
