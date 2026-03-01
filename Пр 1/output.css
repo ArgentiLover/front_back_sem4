@@ -1,0 +1,21 @@
+/* Error: Only 0 arguments allowed, but 1 was passed.
+ *     ,
+ * 5   | @mixin card_press() {
+ *     |        ============ declaration
+ * ... |
+ * 15  |     @include card_press(1.5);
+ *     |     ^^^^^^^^^^^^^^^^^^^^^^^^ invocation
+ *     '
+ *   input.scss 15:5  card-press()
+ *   input.scss 15:5  root stylesheet */
+
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Only 0 arguments allowed, but 1 was passed.\a     \2577 \a 5   \2502  @mixin card_press() {\d\a     \2502         \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501 \2501  declaration\a... \2502 \a 15  \2502      @include card_press(1.5);\d\a     \2502      ^^^^^^^^^^^^^^^^^^^^^^^^ invocation\a     \2575 \a   input.scss 15:5  card-press()\a   input.scss 15:5  root stylesheet";
+}

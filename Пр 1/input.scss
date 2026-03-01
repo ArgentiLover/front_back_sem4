@@ -1,0 +1,33 @@
+$primary-color: #3498db;
+$scale: 1.5;
+
+
+@mixin card_press() {
+    transition: transform 0.15s ease;
+
+    &:active{
+        transform: scale($scale) translateY(50px);
+    }
+}
+
+//вложенный элемент карточки
+.card {
+    @include card_press(1.5);
+
+    margin: auto;
+    vertical-align: auto;
+    padding: 16px;
+    max-width: 40%;
+    min-width: 5%;
+    width: fit-content;
+    background: #222;
+    color: white;
+    
+    &__title {
+        font-size: 20px;
+    }
+
+    &--accent {
+        border: 2px solid $primary-color;
+    }
+}
